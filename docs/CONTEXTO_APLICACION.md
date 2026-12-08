@@ -117,6 +117,10 @@ Registro de celebraciones que se repiten cada año (tomado de las noticias archi
 
 ## 📋 Registro de Cambios (Changelog)
 
+### [2026-12-07] - Noticia Inmaculada Concepción 2026
+- Noticia en banner `inmaculada-2026` con afiche `assets/flyers/noticias/inmaculada-2026.jpg`: Misas 09:30 y 12:00 en el templo; 18:00 encuentro en la entrada del templo; 18:30 peregrinación rezando el Rosario hasta Plaza Ñanco (Ñanco 7834, Las Condes); 19:30 Misa en la plaza junto a la Parroquia Las Nieves; sin Misa de 19:00 en el templo.
+- Calendario: el evento del 8 de diciembre de 2026 muestra ese programa en lugar de los horarios normales del Mes de María.
+
 ### [2026-11-18] - Fechas periódicas en el calendario
 - `data/eventos_parroquiales.json`: nueva sección `recurring.annual` con 14 fechas que se repiten cada año (ver «Fechas periódicas de la parroquia»). El 70° aniversario quedó en el **17 de agosto** (antes figuraba «13 o 16»).
 - `calendario.html`: genera esas fechas para el año del calendario y calcula las móviles desde la Pascua (`easterSunday`).
