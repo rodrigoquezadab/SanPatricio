@@ -117,6 +117,10 @@ Registro de celebraciones que se repiten cada año (tomado de las noticias archi
 
 ## 📋 Registro de Cambios (Changelog)
 
+### [2026-12-10] - Noticia concierto «Navidad Sinfónica Coral»
+- Noticia en banner `navidad-sinfonica-coral-2026` con afiche `assets/flyers/noticias/navidad-sinfonica-coral-2026.jpg`: domingo 20 de diciembre, 18:00 hrs, Sound Dreams Choir & Sound Dreams Orchestra Academy.
+- Calendario: evento del 20 de diciembre de 2026 con el repertorio.
+
 ### [2026-12-07] - Noticia Inmaculada Concepción 2026
 - Noticia en banner `inmaculada-2026` con afiche `assets/flyers/noticias/inmaculada-2026.jpg`: Misas 09:30 y 12:00 en el templo; 18:00 encuentro en la entrada del templo; 18:30 peregrinación rezando el Rosario hasta Plaza Ñanco (Ñanco 7834, Las Condes); 19:30 Misa en la plaza junto a la Parroquia Las Nieves; sin Misa de 19:00 en el templo.
 - Calendario: el evento del 8 de diciembre de 2026 muestra ese programa en lugar de los horarios normales del Mes de María.
