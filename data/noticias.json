@@ -15,9 +15,9 @@
     "description": "Querida comunidad, este martes 8 de diciembre celebramos la Solemnidad de la Inmaculada Concepción y el término del Mes de María. Los invitamos a participar en familia de esta hermosa jornada de fe y encuentro:\n\n📅 Martes 8 de diciembre\n\n⛪ 09:30 y 12:00 hrs — Santa Misa en el templo parroquial San Patricio.\n🤝 18:00 hrs — Encuentro de los peregrinos en la entrada del templo de San Patricio.\n🚶‍♂️📿 18:30 hrs — Peregrinación hacia Plaza Ñanco, rezando el Santo Rosario en distintas estaciones.\n✝️ 19:30 hrs — Santa Misa en Plaza Ñanco junto a la Parroquia Las Nieves (Ñanco 7834, Las Condes) · <a href=\"https://www.google.com/maps/search/?api=1&query=Plaza+%C3%91anco%2C+%C3%91anco+7834%2C+Las+Condes\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-verdeSanPatricio font-semibold underline\">Ver en Google Maps</a>\n\n🗺️ Recorrido de la peregrinación:\nIsabel La Católica › Antonio Planet › Carlos Alvarado › Av. Tomás Moro › Manuel Claro Vial › Florencio Barrios › Plaza Ñanco.\n\n⚠️ Importante: Este día no habrá Misa de 19:00 hrs en el templo.\n\n«Bendita tú entre las mujeres» (Lc 1,42) 💙\n\n¡Los esperamos en Parroquia San Patricio (Av. Isabel La Católica 6319, Las Condes)! 🙌",
     "imageUrl": "assets/flyers/noticias/inmaculada-2026.jpg",
     "date": "07/12/2026",
-    "isActive": true,
-    "isBanner": true,
-    "isArchived": false
+    "isActive": false,
+    "isBanner": false,
+    "isArchived": true
   },
   {
     "id": "hora-santa-vacaciones-2027",
@@ -55,9 +55,9 @@
     "description": "🙏 «En este mes consagrado a ti, enséñanos a rezar, a amar y vivir como verdaderos hijos tuyos.»\n\nHermanas y hermanos, los invitamos a vivir juntos el Mes de María, un tiempo de oración, encuentro y cariño filial hacia nuestra Madre. 💐\n\n👑 Este año la Iglesia conmemora especialmente el centenario de la coronación de la Virgen del Carmen como reina y patrona de Chile.\n\n⛪ HORARIOS DEL MES DE MARÍA\n\n📿 Santo Rosario del Mes de María\n📅 Martes a sábado: 11:15 hrs, en el Salón Capilla\n📅 Lunes a viernes: 18:15 hrs, en la Gruta de la Virgen\n📅 Sábado: 17:15 hrs, en el templo\n\n✝️ Santa Misa\n📅 Lunes: 19:00 hrs.\n📅 Martes a viernes: 12:00 y 19:00 hrs.\n📅 Sábado: 12:00 y 18:00 hrs. (Vísperas)\n📅 Domingo: 09:30, 11:00 y 12:30 hrs.\n\n🏙️ EN PLAZAS DE LA COMUNA REZAREMOS EL SANTO ROSARIO A LAS 20:00 HRS\n\n📍 Viernes 13 de noviembre: Plaza Isabel La Católica (Av. Alexander Fleming 6575) · <a href=\"https://www.google.com/maps/search/?api=1&query=Av.+Alexander+Fleming+6575%2C+Las+Condes%2C+Regi%C3%B3n+Metropolitana\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-verdeSanPatricio font-semibold underline\">Ver en Google Maps</a>\n📍 Viernes 20 de noviembre: Plaza Cabildo (Arquería 6135) · <a href=\"https://www.google.com/maps/search/?api=1&query=Arquer%C3%ADa+6135%2C+Las+Condes%2C+Regi%C3%B3n+Metropolitana\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-verdeSanPatricio font-semibold underline\">Ver en Google Maps</a>\n📍 Viernes 27 de noviembre: Plaza La Concordia (Latadía con Sebastián Elcano) · <a href=\"https://www.google.com/maps/search/?api=1&query=Latad%C3%ADa+y+Sebasti%C3%A1n+Elcano%2C+Las+Condes%2C+Regi%C3%B3n+Metropolitana\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-verdeSanPatricio font-semibold underline\">Ver en Google Maps</a>\n📍 Viernes 4 de diciembre: Plaza Horacio Rivarola (Martín Alonso Pinzón 5180) · <a href=\"https://www.google.com/maps/search/?api=1&query=Mart%C3%ADn+Alonso+Pinz%C3%B3n+5180%2C+Las+Condes%2C+Regi%C3%B3n+Metropolitana\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-verdeSanPatricio font-semibold underline\">Ver en Google Maps</a>\n\n💙 ¡Los esperamos con alegría! Invita a tu familia, a tus vecinos y amigos a acompañarnos a rezar a María.\n\n📍 Parroquia San Patricio\nIsabel La Católica 6319, Las Condes\n\n#MesDeMaría #ParroquiaSanPatricio #VirgenDelCarmen #LasCondes #IglesiaCatólica",
     "imageUrl": "assets/flyers/noticias/mes-de-maria-2026-v3.jpg",
     "date": "13/11/2026",
-    "isActive": true,
-    "isBanner": true,
-    "isArchived": false
+    "isActive": false,
+    "isBanner": false,
+    "isArchived": true
   },
   {
     "id": "pastoral-de-la-salud",
