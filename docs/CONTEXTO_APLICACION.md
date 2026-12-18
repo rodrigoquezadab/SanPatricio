@@ -117,6 +117,9 @@ Registro de celebraciones que se repiten cada año (tomado de las noticias archi
 
 ## 📋 Registro de Cambios (Changelog)
 
+### [2026-12-18] - Noticia campaña «Navidad con el Hermano»
+- Noticia en banner `navidad-con-el-hermano-2026` con afiche `assets/flyers/noticias/navidad-con-el-hermano-2026.jpg`: meta de 120 cajas de cena, $46.000 por caja, aportes parciales y datos de transferencia de la parroquia (Pastoral Social Caritas, Arzobispado de Santiago).
+
 ### [2026-12-10] - Noticia concierto «Navidad Sinfónica Coral»
 - Noticia en banner `navidad-sinfonica-coral-2026` con afiche `assets/flyers/noticias/navidad-sinfonica-coral-2026.jpg`: domingo 20 de diciembre, 18:00 hrs, Sound Dreams Choir & Sound Dreams Orchestra Academy.
 - Calendario: evento del 20 de diciembre de 2026 con el repertorio.
