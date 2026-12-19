@@ -252,6 +252,8 @@ document.addEventListener("DOMContentLoaded", function () {
                             const mKey = (month + 1).toString().padStart(2, '0');
                             const dKey = day.toString().padStart(2, '0');
                             const dateKey = yKey + mKey + dKey;
+                            // Fechas sin las actividades semanales (por ejemplo, Nochebuena)
+                            if (rule.except && rule.except.includes(dateKey)) continue;
                             rule.events.forEach(ev => {
                                 localEvents.push({
                                     start: dateKey,

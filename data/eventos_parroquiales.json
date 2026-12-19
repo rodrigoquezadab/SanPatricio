@@ -340,6 +340,21 @@
       "start": "20261220",
       "summary": "🔵 [P] Concierto «Navidad Sinfónica Coral»",
       "description": "18:00 hrs: Concierto de Navidad en el templo parroquial, interpretado por Sound Dreams Choir & Sound Dreams Orchestra Academy. Clásicos navideños y bandas sonoras del cine: Gloria (Vivaldi), Suite de El Expreso Polar, This Land (El Rey León), Ice Dance (Edward Scissorhands), Lacrimosa del Réquiem (Mozart), Where Dreams Are Born (Inteligencia Artificial) y Aleluya de El Mesías (Händel)."
+    },
+    {
+      "start": "20261224",
+      "summary": "🔵 [P] Misa de Nochebuena",
+      "description": "20:00 hrs: Misa de Nochebuena. Trae al Niño Jesús de tu pesebre para recibir su bendición."
+    },
+    {
+      "start": "20261225",
+      "summary": "🔵 [P] Misas de Navidad",
+      "description": "Misas de Navidad a las 09:30, 12:00 y 19:00 hrs."
+    },
+    {
+      "start": "20261229",
+      "summary": "🔵 [P] Concierto de Navidad a capela",
+      "description": "20:00 hrs: Concierto de Navidad a capela, solo voces que cantan al Niño Dios."
     }
   ],
   "recurring": {
@@ -347,6 +362,9 @@
       {
         "dayOfWeek": 4,
         "comment": "Todos los jueves del año",
+        "except": [
+          "20261224"
+        ],
         "events": [
           {
             "summary": "🔵 [P] Adoración al Santísimo",

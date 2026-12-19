@@ -117,6 +117,10 @@ Registro de celebraciones que se repiten cada año (tomado de las noticias archi
 
 ## 📋 Registro de Cambios (Changelog)
 
+### [2026-12-19] - Fechas de Navidad en el calendario
+- `data/eventos_parroquiales.json`: 24 dic Misa de Nochebuena 20:00; 25 dic Misas 09:30, 12:00 y 19:00; 29 dic Concierto de Navidad a capela 20:00 (según la noticia `navidad-2026`).
+- Reglas semanales: nuevo campo opcional `except` (lista de fechas `AAAAMMDD`) para omitir las actividades de ese día; el jueves 24 de diciembre no muestra Adoración, Misa de 19:00 ni Taller TAOS. `calendario.html` lo respeta.
+
 ### [2026-12-19] - Noticia «Navidad 2026: Calendario de Celebraciones»
 - Noticia en banner `navidad-2026` con afiche `assets/flyers/noticias/navidad-2026-calendario.jpg`: jueves 24, 20:00 hrs, Misa de Nochebuena con bendición de los Niños Jesús de los pesebres; viernes 25, Misas 09:30, 12:00 y 19:00 hrs; martes 29, 20:00 hrs, Concierto de Navidad a capela.
 
