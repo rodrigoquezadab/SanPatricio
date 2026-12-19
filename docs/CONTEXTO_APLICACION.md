@@ -117,6 +117,9 @@ Registro de celebraciones que se repiten cada año (tomado de las noticias archi
 
 ## 📋 Registro de Cambios (Changelog)
 
+### [2026-12-19] - Noticia «Navidad 2026: Calendario de Celebraciones»
+- Noticia en banner `navidad-2026` con afiche `assets/flyers/noticias/navidad-2026-calendario.jpg`: jueves 24, 20:00 hrs, Misa de Nochebuena con bendición de los Niños Jesús de los pesebres; viernes 25, Misas 09:30, 12:00 y 19:00 hrs; martes 29, 20:00 hrs, Concierto de Navidad a capela.
+
 ### [2026-12-18] - Noticia campaña «Navidad con el Hermano»
 - Noticia en banner `navidad-con-el-hermano-2026` con afiche `assets/flyers/noticias/navidad-con-el-hermano-2026.jpg`: meta de 120 cajas de cena, $46.000 por caja, aportes parciales y datos de transferencia de la parroquia (Pastoral Social Caritas, Arzobispado de Santiago).
 
