@@ -178,6 +178,10 @@ document.addEventListener("DOMContentLoaded", function () {
     const eventsByDate = {};
     let currentYear = 2026;
     let currentMonth = 6; // July by default (or current month if in 2026)
+    // Meses navegables: de enero de 2026 a enero de 2027 (mes 0 = enero)
+    const FIRST_MONTH = { year: 2026, month: 0 };
+    const LAST_MONTH = { year: 2027, month: 0 };
+    const monthIndex = (y, m) => y * 12 + m;
     let selectedDateStr = null;
 
     const MONTH_NAMES = [
@@ -723,39 +727,54 @@ document.addEventListener("DOMContentLoaded", function () {
         const prevBtn = document.getElementById('prev-month-btn');
         const nextBtn = document.getElementById('next-month-btn');
         
-        prevBtn.disabled = currentMonth === 0;
-        prevBtn.style.opacity = currentMonth === 0 ? '0.3' : '1';
-        prevBtn.style.cursor = currentMonth === 0 ? 'not-allowed' : 'pointer';
+        const atFirst = monthIndex(currentYear, currentMonth) <= monthIndex(FIRST_MONTH.year, FIRST_MONTH.month);
+        const atLast = monthIndex(currentYear, currentMonth) >= monthIndex(LAST_MONTH.year, LAST_MONTH.month);
         
-        nextBtn.disabled = currentMonth === 11;
-        nextBtn.style.opacity = currentMonth === 11 ? '0.3' : '1';
-        nextBtn.style.cursor = currentMonth === 11 ? 'not-allowed' : 'pointer';
+        prevBtn.disabled = atFirst;
+        prevBtn.style.opacity = atFirst ? '0.3' : '1';
+        prevBtn.style.cursor = atFirst ? 'not-allowed' : 'pointer';
+        
+        nextBtn.disabled = atLast;
+        nextBtn.style.opacity = atLast ? '0.3' : '1';
+        nextBtn.style.cursor = atLast ? 'not-allowed' : 'pointer';
     }
 
     const today = new Date();
-    currentYear = 2026;
-    currentMonth = today.getFullYear() === 2026 ? today.getMonth() : 6; // July as default for 2026
+    const todayIdx = monthIndex(today.getFullYear(), today.getMonth());
+    const todayInRange = todayIdx >= monthIndex(FIRST_MONTH.year, FIRST_MONTH.month) && todayIdx <= monthIndex(LAST_MONTH.year, LAST_MONTH.month);
+    if (todayInRange) {
+        currentYear = today.getFullYear();
+        currentMonth = today.getMonth();
+    } else if (todayIdx > monthIndex(LAST_MONTH.year, LAST_MONTH.month)) {
+        currentYear = LAST_MONTH.year;
+        currentMonth = LAST_MONTH.month;
+    } else {
+        currentYear = 2026;
+        currentMonth = 6; // July as default for 2026
+    }
 
     Promise.all([
         fetch('assets/calendar-2026.ics').then(r => { if (!r.ok) throw new Error('Failed to fetch calendar'); return r.text(); }),
+        // Calendario litúrgico 2027 (para enero); si falla, el calendario sigue funcionando sin él
+        fetch('assets/calendar-2027.ics').then(r => r.ok ? r.text() : '').catch(() => ''),
         fetch('data/eventos_parroquiales.json?v=' + new Date().getTime()).then(r => r.json()).catch(() => ({ oneTime: [], recurring: { weekly: [], dateRange: [] } }))
-    ]).then(([icsText, eventsData]) => {
+    ]).then(([icsText, icsText2027, eventsData]) => {
             loadLocalEvents(eventsData);
-            parseICS(icsText);
+            parseICS(icsText + '\n' + icsText2027);
             
             document.getElementById('calendar-loading').classList.add('hidden');
             document.getElementById('calendar-content').classList.remove('hidden');
             
             updateNavButtons();
             
-            const initialDay = today.getFullYear() === 2026 ? today.getDate() : 1;
+            const initialDay = todayInRange ? today.getDate() : 1;
             const initialDateStr = formatDateKey(currentYear, currentMonth, initialDay);
             
             selectDay(initialDateStr);
             
             document.getElementById('prev-month-btn').addEventListener('click', () => {
-                if (currentMonth > 0) {
-                    currentMonth--;
+                if (monthIndex(currentYear, currentMonth) > monthIndex(FIRST_MONTH.year, FIRST_MONTH.month)) {
+                    if (currentMonth === 0) { currentYear--; currentMonth = 11; } else { currentMonth--; }
                     selectedDateStr = formatDateKey(currentYear, currentMonth, 1);
                     renderCalendar(currentYear, currentMonth);
                     selectDay(selectedDateStr);
@@ -764,8 +783,8 @@ document.addEventListener("DOMContentLoaded", function () {
             });
 
             document.getElementById('next-month-btn').addEventListener('click', () => {
-                if (currentMonth < 11) {
-                    currentMonth++;
+                if (monthIndex(currentYear, currentMonth) < monthIndex(LAST_MONTH.year, LAST_MONTH.month)) {
+                    if (currentMonth === 11) { currentYear++; currentMonth = 0; } else { currentMonth++; }
                     selectedDateStr = formatDateKey(currentYear, currentMonth, 1);
                     renderCalendar(currentYear, currentMonth);
                     selectDay(selectedDateStr);

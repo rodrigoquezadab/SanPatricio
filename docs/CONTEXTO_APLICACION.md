@@ -113,9 +113,14 @@ Registro de celebraciones que se repiten cada año (tomado de las noticias archi
 | 8 de diciembre | Inmaculada Concepción, término del Mes de María | Tradición: procesión a Plaza Ñanco con Parroquia Las Nieves (confirmar cada año) | ✅ |
 | 24 dic / 3 ene | Misa de Nochebuena; visita de los Reyes Magos | Según compendio 2026; no está en `annual` | — |
 
-**Pendiente para 2027**: el calendario sigue fijo en 2026 (`assets/calendar-2026.ics`, `"year": 2026` y `currentYear = 2026` en `calendario.html`). Al pasar a 2027 hay que cambiar el `.ics` litúrgico y el año; las fechas de `annual` aparecerán solas. Al hacerlo, agregar en `oneTime` la visita de los Reyes Magos: domingo 3 de enero de 2027, al finalizar la Misa de 12:30 hrs (noticia `reyes-magos-2026`).
+**Pendiente para 2027**: el calendario sigue fijo en 2026 (`assets/calendar-2026.ics`, `"year": 2026` y `currentYear = 2026` en `calendario.html`). Al pasar a 2027 hay que cambiar el `.ics` litúrgico y el año; las fechas de `annual` aparecerán solas. Mientras tanto, `calendario.html` permite avanzar hasta enero de 2027 (`LAST_MONTH`) y carga `assets/calendar-2027.ics` (GCatholic, Chile) para ese mes; en enero de 2027 no se generan las actividades semanales ni las fechas de `annual`, solo los eventos puntuales de `oneTime`.
 
 ## 📋 Registro de Cambios (Changelog)
+
+### [2026-12-20] - Enero de 2027 en el calendario y noticia «Santa María, Madre de Dios»
+- `calendario.html`: navegación de enero de 2026 a enero de 2027 (`FIRST_MONTH` / `LAST_MONTH`), con cambio de año entre diciembre y enero; carga además `assets/calendar-2027.ics` (calendario litúrgico de GCatholic para Chile).
+- `data/eventos_parroquiales.json`: 1 de enero de 2027, Misa de la Solemnidad de Santa María, Madre de Dios, 12:00 hrs; 3 de enero de 2027, visita de los Reyes Magos al finalizar la Misa de 12:30 hrs.
+- Noticia en banner `santa-maria-madre-de-dios-2027` con afiche `assets/flyers/noticias/santa-maria-madre-de-dios-2027.jpg`.
 
 ### [2026-12-20] - Noticia «Visita de los Reyes Magos»
 - Noticia en banner `reyes-magos-2026` con afiche `assets/flyers/noticias/reyes-magos-2026.jpg`: lunes 28 de diciembre, 17:30 hrs, escritura de cartas y buzón; domingo 3 de enero, visita de los Reyes Magos al finalizar la Misa de 12:30 hrs.

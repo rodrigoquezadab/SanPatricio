@@ -360,6 +360,16 @@
       "start": "20261229",
       "summary": "🔵 [P] Concierto de Navidad a capela",
       "description": "20:00 hrs: Concierto de Navidad a capela, solo voces que cantan al Niño Dios."
+    },
+    {
+      "start": "20270101",
+      "summary": "🔵 [P] Misa de la Solemnidad de Santa María, Madre de Dios",
+      "description": "12:00 hrs: Santa Misa, primera Eucaristía del año. Comencemos el año bajo el amparo de nuestra Madre."
+    },
+    {
+      "start": "20270103",
+      "summary": "🔵 [P] Visita de los Reyes Magos",
+      "description": "Al finalizar la Misa de 12:30 hrs: ¡Melchor, Gaspar y Baltasar visitan nuestra parroquia! Vengan en familia a recibirlos."
     }
   ],
   "recurring": {
