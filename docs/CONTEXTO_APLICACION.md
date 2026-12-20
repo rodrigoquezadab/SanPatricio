@@ -113,9 +113,13 @@ Registro de celebraciones que se repiten cada año (tomado de las noticias archi
 | 8 de diciembre | Inmaculada Concepción, término del Mes de María | Tradición: procesión a Plaza Ñanco con Parroquia Las Nieves (confirmar cada año) | ✅ |
 | 24 dic / 3 ene | Misa de Nochebuena; visita de los Reyes Magos | Según compendio 2026; no está en `annual` | — |
 
-**Pendiente para 2027**: el calendario sigue fijo en 2026 (`assets/calendar-2026.ics`, `"year": 2026` y `currentYear = 2026` en `calendario.html`). Al pasar a 2027 hay que cambiar el `.ics` litúrgico y el año; las fechas de `annual` aparecerán solas.
+**Pendiente para 2027**: el calendario sigue fijo en 2026 (`assets/calendar-2026.ics`, `"year": 2026` y `currentYear = 2026` en `calendario.html`). Al pasar a 2027 hay que cambiar el `.ics` litúrgico y el año; las fechas de `annual` aparecerán solas. Al hacerlo, agregar en `oneTime` la visita de los Reyes Magos: domingo 3 de enero de 2027, al finalizar la Misa de 12:30 hrs (noticia `reyes-magos-2026`).
 
 ## 📋 Registro de Cambios (Changelog)
+
+### [2026-12-20] - Noticia «Visita de los Reyes Magos»
+- Noticia en banner `reyes-magos-2026` con afiche `assets/flyers/noticias/reyes-magos-2026.jpg`: lunes 28 de diciembre, 17:30 hrs, escritura de cartas y buzón; domingo 3 de enero, visita de los Reyes Magos al finalizar la Misa de 12:30 hrs.
+- Calendario: 28 de diciembre «Cartas a los Reyes Magos». El 3 de enero de 2027 queda pendiente porque el calendario está fijo en 2026.
 
 ### [2026-12-19] - Fechas de Navidad en el calendario
 - `data/eventos_parroquiales.json`: 24 dic Misa de Nochebuena 20:00; 25 dic Misas 09:30, 12:00 y 19:00; 29 dic Concierto de Navidad a capela 20:00 (según la noticia `navidad-2026`).
